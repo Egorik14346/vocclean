@@ -1,5 +1,7 @@
 # voclean
 
+[![ci](https://github.com/Egorik14346/vocclean/actions/workflows/ci.yml/badge.svg)](https://github.com/Egorik14346/vocclean/actions/workflows/ci.yml)
+
 Вырезает нецензурные слова из трека и подставляет на их место инструментал:
 слово исчезает полностью, бит и вокал вокруг продолжаются без паузы и без
 «запикивания». Оригинал не меняется — рядом появляется
