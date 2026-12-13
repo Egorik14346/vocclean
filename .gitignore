@@ -1,0 +1,47 @@
+# --- python / packaging ---------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# --- working folders ------------------------------------------------------
+music/
+voclean-work/
+tmp/
+lyrics_cache/
+stems/
+stems*/
+_clean_check/
+
+# --- audio and per-track artefacts ---------------------------------------
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aiff
+*.aif
+*.opus
+*.ogg
+
+# our own json/csv/log artefacts start with an underscore
+_*.json
+_*.txt
+_*.csv
+_*.md
+
+# personal per-track fixes (format example lives in examples/)
+overrides.json
+
+# --- editors / os ---------------------------------------------------------
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+
+# uv created a lock while running the tests; this project pins nothing
+uv.lock

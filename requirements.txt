@@ -1,0 +1,12 @@
+# Install torch/torchaudio FIRST, built for your machine:
+#   GPU, CUDA 12.6:  pip install torch torchaudio --index-url https://download.pytorch.org/whl/cu126
+#   CPU only:        pip install torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+# Then:
+faster-whisper>=1.1
+demucs>=4.0
+transformers>=4.40
+soundfile>=0.12
+numpy>=1.24
+scipy>=1.10
+requests>=2.28
+beautifulsoup4>=4.11

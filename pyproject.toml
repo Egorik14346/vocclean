@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voclean"
+version = "0.1.0"
+description = "Cut swear words out of songs: instrumental substitution, sample-accurate, with a re-listening audit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "voclean contributors" }]
+keywords = ["audio", "profanity", "demucs", "whisper", "karaoke", "dj"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Analysis",
+    "Topic :: Multimedia :: Sound/Audio :: Editing",
+]
+dependencies = [
+    "faster-whisper>=1.1",
+    "demucs>=4.0",
+    "transformers>=4.40",
+    "soundfile>=0.12",
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "requests>=2.28",
+    "beautifulsoup4>=4.11",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.4", "pytest>=8"]
+
+[project.scripts]
+voclean = "voclean.cli:main"
+
+[tool.setuptools]
+packages = ["voclean"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
